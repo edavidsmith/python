@@ -12,12 +12,18 @@ class Television:
         self.__channel = Television.MIN_CHANNEL
 
     def power(self):
+        """
+        method to power the tv on or off
+        """
         if not self.__status:
             self.__status = True
         else:
             self.__status = False
 
     def mute(self):
+        """
+        method to toggle mute on or off
+        """
         if not self.__status:
             return
         Television.volume_at_muted = self.__volume
@@ -28,6 +34,9 @@ class Television:
             self.__muted = False
 
     def channel_up(self):
+        """
+        method to change the channel up 1
+        """
         if not self.__status:
             return
 
@@ -37,6 +46,9 @@ class Television:
             self.__channel += 1
 
     def channel_down(self):
+        """
+        method to change the channel down one
+        """
         if not self.__status:
             return
 
@@ -46,6 +58,9 @@ class Television:
             self.__channel -= 1
 
     def volume_up(self):
+        """
+        method to change the volume up by 1
+        """
         if not self.__status:
             return
 
@@ -64,6 +79,9 @@ class Television:
             self.__volume += 1
 
     def volume_down(self):
+        """
+        method to change the volume down by one
+        """
         if not self.__status:
             return
 
